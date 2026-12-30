@@ -5,7 +5,7 @@
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
-    "firebase-tools": "^15.40.0",
+    "firebase-tools": "^16.0.1",
     "tailwindcss": "^4.3.1"
   }
 }
